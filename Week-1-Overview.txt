@@ -1,0 +1,60 @@
+VOLKSWAGEN IMBIOTHON – WEEK 1 OVERVIEW
+
+Domain: Domain 3 – Emerging Technologies
+Organizer: Volkswagen Group
+Challenge: Volkswagen Imbiothon
+Learning Level: Beginner
+
+1. INTRODUCTION
+
+This document describes my Week 1 learning activities for the Volkswagen Imbiothon challenge. The main focus is to develop basic computing knowledge, understand digital safety and practise essential computer operations.
+
+2. WEEK 1 OBJECTIVES
+
+- Understand basic computer hardware components.
+- Learn about operating systems.
+- Understand files and folder management.
+- Practise basic command-line commands.
+- Learn essential digital safety practices.
+- Record baseline knowledge and learning progress.
+
+3. DAILY LEARNING PLAN
+
+Day 1:
+Complete a baseline assessment covering computing fundamentals and digital safety.
+
+Day 2:
+Review the required software tools and understand basic computer and laboratory safety practices.
+
+Day 3:
+Learn about computer hardware, operating systems and file management.
+
+Day 4:
+Practise command-line operations and basic file navigation.
+
+Day 5:
+Prepare the project log, record baseline results and update the GitHub repository.
+
+4. TOOLS AND TECHNOLOGIES
+
+- Windows Operating System
+- Command Prompt
+- File Explorer
+- Git
+- GitHub
+
+5. EXPECTED LEARNING OUTCOMES
+
+By the end of Week 1, I aim to understand basic computer components, operating systems, file management, command-line operations and digital safety.
+
+6. WEEK 1 DELIVERABLES
+
+- GitHub repository with README documentation.
+- Baseline assessment results.
+- Project log.
+- Screenshots of practical learning activities.
+- Weekly student progress report.
+
+7. CONCLUSION
+
+Week 1 provides a foundation for understanding computing fundamentals and emerging technologies. These activities will help me improve my technical knowledge and prepare for future practical challenges.
